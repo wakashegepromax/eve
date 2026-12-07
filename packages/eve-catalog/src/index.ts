@@ -779,6 +779,18 @@ export const INTEGRATIONS: readonly IntegrationEntry[] = [
     },
   },
   {
+    slug: "mnemoverse",
+    name: "Mnemoverse",
+    kind: "connection",
+    tagline: "Hosted long-term memory for agents, shared across sessions and tools.",
+    surfaces: { scaffoldable: false, registry: true, gallery: false },
+    connection: {
+      description:
+        "Mnemoverse: hosted long-term memory for agents, shared across sessions and tools.",
+      mcp: { url: "https://mcp.mnemoverse.com/mcp" },
+    },
+  },
+  {
     slug: "natural",
     name: "Natural",
     kind: "connection",
