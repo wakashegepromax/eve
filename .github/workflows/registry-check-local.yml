@@ -1,6 +1,8 @@
 name: Registry check local
 on:
   workflow_dispatch:
+  push:
+    branches: [fix/5615-mnemoverse-connection]
 jobs:
   registry-check:
     runs-on: ubuntu-latest
