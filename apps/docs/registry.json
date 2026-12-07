@@ -1696,6 +1696,22 @@
       ]
     },
     {
+      "name": "connection/mnemoverse",
+      "type": "registry:item",
+      "title": "Mnemoverse",
+      "description": "Hosted long-term memory for agents, shared across sessions and tools.",
+      "envVars": {
+        "MNEMOVERSE_API_KEY": ""
+      },
+      "files": [
+        {
+          "path": "registry/connections/mnemoverse.ts",
+          "type": "registry:file",
+          "target": "agent/connections/mnemoverse.ts"
+        }
+      ]
+    },
+    {
       "name": "connection/natural",
       "type": "registry:item",
       "title": "Natural",
